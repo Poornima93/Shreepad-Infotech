@@ -1,0 +1,10 @@
+{
+  "name": "shreepad-infotech-sit",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "node backend/server.js",
+    "build": "npm --prefix frontend run build"
+  }
+}

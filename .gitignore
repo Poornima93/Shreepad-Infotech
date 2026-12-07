@@ -1,5 +1,6 @@
 node_modules/
-.next/
+backend/data/
+frontend/.next/
 out/
 build/
 *.tsbuildinfo

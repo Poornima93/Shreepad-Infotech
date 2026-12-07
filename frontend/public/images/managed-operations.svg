@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="20" x2="640" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f253c"/>
+      <stop offset="1" stop-color="#172440"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="160" y1="150" x2="480" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6ae4d4"/>
+      <stop offset=".5" stop-color="#76b8ff"/>
+      <stop offset="1" stop-color="#a79cff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v300H0z"/>
+  <circle cx="320" cy="150" r="108" stroke="#6faee8" stroke-opacity=".16" stroke-width="1.5"/>
+  <circle cx="320" cy="150" r="76" stroke="#6ae4d4" stroke-opacity=".24" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <rect x="132" y="68" width="376" height="164" rx="14" fill="#0b172a" stroke="#7fb3ee" stroke-opacity=".35" stroke-width="1.5"/>
+  <path d="M164 168h58l24-38 28 62 30-78 26 54h46l22-26 24 26h54" stroke="url(#pulse)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="304" cy="114" r="5" fill="#9af0e4"/>
+  <circle cx="246" cy="130" r="4" fill="#76b8ff"/>
+  <circle cx="398" cy="142" r="4" fill="#b49aff"/>
+  <rect x="164" y="92" width="84" height="8" rx="4" fill="#6ae4d4" fill-opacity=".8"/>
+  <rect x="164" y="108" width="54" height="5" rx="2.5" fill="#5e789c"/>
+  <rect x="410" y="90" width="66" height="22" rx="11" fill="#132d48" stroke="#6ae4d4" stroke-opacity=".5"/>
+  <circle cx="424" cy="101" r="4" fill="#6ae4d4"/>
+  <rect x="434" y="98" width="30" height="5" rx="2.5" fill="#b7e9f2"/>
+  <rect x="164" y="202" width="96" height="6" rx="3" fill="#466082"/>
+  <rect x="274" y="202" width="96" height="6" rx="3" fill="#466082"/>
+  <rect x="384" y="202" width="92" height="6" rx="3" fill="#466082"/>
+</svg>
