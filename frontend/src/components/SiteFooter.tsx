@@ -43,12 +43,12 @@ export default function SiteFooter() {
           <div className="footer-col">
             <h3>Company</h3>
             <ul>
-              <li><Link href="/#industries">Industries</Link></li>
-              <li><Link href="/#approach">Delivery Methodology</Link></li>
-              <li><Link href="/#work">Solution Architectures</Link></li>
-              <li><Link href="/#insights">Insights &amp; AI Guide</Link></li>
-              <li><Link href="/#about">About Shreepad</Link></li>
-              <li><Link href="/#careers">Careers</Link></li>
+              <li><Link href="/services">All Services</Link></li>
+              <li><Link href="/industries">Industries</Link></li>
+              <li><Link href="/solutions">Solutions &amp; Methodology</Link></li>
+              <li><Link href="/insights">Insights &amp; AI Guide</Link></li>
+              <li><Link href="/about">About Shreepad</Link></li>
+              <li><Link href="/careers">Careers</Link></li>
             </ul>
           </div>
 

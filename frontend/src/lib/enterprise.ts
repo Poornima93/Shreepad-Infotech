@@ -239,3 +239,41 @@ export const methodologyPillars = [
       "Transparent communication, clean documentation, and dedicated post-launch operations that empower your internal teams.",
   },
 ];
+
+export const careerTracks = [
+  {
+    title: "Full-Stack & Platform Engineers",
+    focus: "Next.js, React, TypeScript, Node.js, and resilient API platforms.",
+  },
+  {
+    title: "Cloud & DevSecOps Architects",
+    focus: "Kubernetes, Terraform, CI/CD automation, and multi-cloud reliability.",
+  },
+  {
+    title: "AI, Data & Analytics Specialists",
+    focus: "Governed LLM workflows, RAG pipelines, and enterprise analytics.",
+  },
+  {
+    title: "Product Designers & QA Leads",
+    focus: "Enterprise UX systems, automated regression, and release quality.",
+  },
+];
+
+export const companyValues = [
+  {
+    title: "Partner-First Accountability",
+    description: "Direct access to senior engineers and solution architects from discovery through launch.",
+  },
+  {
+    title: "Pragmatic Innovation",
+    description: "AI and cloud choices grounded in security, maintainability, and measurable operational ROI.",
+  },
+  {
+    title: "Engineering Craftsmanship",
+    description: "Clean codebases, automated quality gates, and documentation that empowers internal teams.",
+  },
+  {
+    title: "Zero-Trust Discipline",
+    description: "Least-privilege access, compliance readiness, and resilient architecture built in from day one.",
+  },
+];

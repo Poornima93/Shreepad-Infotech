@@ -1,80 +1,80 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import {
-  Activity,
   ArrowDown,
-  ArrowRight,
   ArrowUpRight,
-  Asterisk,
-  Bot,
   BrainCircuit,
-  BriefcaseBusiness,
   CheckCircle2,
   Cloud,
   Code2,
+  Compass,
   Cpu,
   Globe2,
   Layers3,
-  Mail,
-  MapPin,
   MessageCircle,
   MessageSquare,
-  Phone,
   ShieldCheck,
   Sparkles,
+  Workflow,
 } from "lucide-react";
-import { useCallback, useState } from "react";
-import AiGuideModal from "@/components/AiGuideModal";
-import CareerApplicationModal from "@/components/CareerApplicationModal";
-import IndustriesShowcase from "@/components/IndustriesShowcase";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import {
-  companyContact,
-  insights,
-  methodologyPillars,
-  solutionBlueprints,
-} from "@/lib/enterprise";
-import { services } from "@/lib/services";
+import { companyContact } from "@/lib/enterprise";
 
-const capabilityRibbon = [
-  { label: "DIGITAL ENGINEERING", icon: Code2 },
-  { label: "AI & COGNITIVE DATA", icon: Cpu },
-  { label: "CLOUD & DEVOPS", icon: Cloud },
-  { label: "CYBERSECURITY", icon: ShieldCheck },
-  { label: "ENTERPRISE CONSULTING", icon: BriefcaseBusiness },
-  { label: "MANAGED OPERATIONS", icon: Activity },
+const enterpriseEthos = [
+  { label: "ARCHITECTURE-FIRST", icon: Compass },
+  { label: "GOVERNED AI", icon: Cpu },
+  { label: "CLOUD RESILIENCE", icon: Cloud },
+  { label: "ZERO-TRUST SECURITY", icon: ShieldCheck },
+  { label: "FULL-STACK CRAFT", icon: Code2 },
+  { label: "DAY-TWO RELIABILITY", icon: Workflow },
 ];
 
-const careerTracks = [
-  "Full-Stack & Platform Engineers",
-  "Cloud & DevSecOps Architects",
-  "AI, Data & Analytics Specialists",
-  "Product Designers & QA Leads",
+const executiveDifferentiators = [
+  {
+    number: "01",
+    title: "Senior-Led Engineering Accountability",
+    summary:
+      "Every initiative is guided directly by principal architects and senior engineers from discovery through production—eliminating handoff friction and diluted ownership.",
+    highlight: "Direct architect engagement",
+  },
+  {
+    number: "02",
+    title: "Practical, Governed AI Adoption",
+    summary:
+      "We embed retrieval-augmented assistants, workflow automation, and decision analytics behind strict permission boundaries and human-in-the-loop verification.",
+    highlight: "Audit-ready guardrails",
+  },
+  {
+    number: "03",
+    title: "Phased Modernization Without Disruption",
+    summary:
+      "We evolve legacy core systems safely using strangler-pattern APIs, containerized cloud workloads, and automated regression suites—avoiding risky big-bang rewrites.",
+    highlight: "Zero-downtime evolution",
+  },
+  {
+    number: "04",
+    title: "Security & Quality Built Into Delivery",
+    summary:
+      "Zero-Trust identity posture, dependency scanning, automated end-to-end testing, and observability telemetry are baked directly into CI/CD pipelines from day one.",
+    highlight: "Compliance by design",
+  },
+];
+
+const partnerCommitments = [
+  "Transparent sprint cadence and milestone-backed delivery",
+  "Clean, maintainable codebases and architecture documentation",
+  "Vendor-neutral cloud and AI technology recommendations",
+  "Structured post-launch reliability and knowledge transfer",
 ];
 
 export default function Home() {
-  const [chatOpen, setChatOpen] = useState(false);
-  const [chatPrompt, setChatPrompt] = useState("");
-  const [careerModalOpen, setCareerModalOpen] = useState(false);
-
-  const closeCareerModal = useCallback(() => setCareerModalOpen(false), []);
-
-  function openGuideWithPrompt(promptText = "") {
-    setChatPrompt(promptText);
-    setChatOpen(true);
-  }
-
   return (
     <main>
       <div className="announcement">
         <span className="announcement-dot" />
-        <span>ENTERPRISE TECHNOLOGY &amp; AI TRANSFORMATION PARTNER</span>
-        <a href="#insights">
-          Launch AI Solution Guide <ArrowRight size={13} />
-        </a>
+        <span>ENTERPRISE TECHNOLOGY &amp; AI TRANSFORMATION PARTNER · USE MENU ABOVE TO EXPLORE FULL CAPABILITIES</span>
       </div>
 
       <SiteHeader />
@@ -99,8 +99,8 @@ export default function Home() {
               <Link className="button button-lime" href="/contact">
                 Start a transformation <ArrowUpRight size={17} />
               </Link>
-              <a className="button button-ghost" href="#services">
-                Explore capabilities <ArrowDown size={16} />
+              <a className="button button-ghost" href="#why-shreepad">
+                Why Shreepad Infotech <ArrowDown size={16} />
               </a>
             </div>
             <div className="hero-pillars">
@@ -174,17 +174,17 @@ export default function Home() {
           <div className="hero-bottom-inner">
             <span>SHREEPAD INFOTECH</span>
             <span className="bottom-rule" />
-            <span>ADVISORY · DIGITAL ENGINEERING · CLOUD · CYBERSECURITY</span>
+            <span>LUCKNOW · INDIA · GLOBAL ENTERPRISE DELIVERY</span>
           </div>
         </div>
       </section>
 
-      {/* CAPABILITY RIBBON */}
-      <section className="trust-bar" aria-label="Core enterprise capabilities">
+      {/* ENGINEERING ETHOS RIBBON */}
+      <section className="trust-bar" aria-label="Enterprise engineering principles">
         <div className="trust-bar-inner">
-          <span className="trust-bar-label">CORE PRACTICES</span>
+          <span className="trust-bar-label">ENGINEERING ETHOS</span>
           <div className="trust-bar-items">
-            {capabilityRibbon.map(({ label, icon: Icon }) => (
+            {enterpriseEthos.map(({ label, icon: Icon }) => (
               <div key={label} className="trust-item">
                 <Icon size={17} />
                 <span>{label}</span>
@@ -194,299 +194,57 @@ export default function Home() {
         </div>
       </section>
 
-      {/* SERVICES PORTFOLIO */}
-      <section className="section services-section" id="services">
+      {/* WHY SHREEPAD INFOTECH */}
+      <section className="section why-section" id="why-shreepad">
         <div className="section-container">
           <div className="section-heading">
             <div>
               <div className="eyebrow">
-                <span className="eyebrow-line" /> WHAT WE DO
+                <span className="eyebrow-line" /> WHY SHREEPAD INFOTECH
               </div>
               <h2>
-                Integrated capabilities for <span className="serif-word">modern enterprises.</span>
+                Built for enterprises that demand <span className="serif-word">clarity and speed.</span>
               </h2>
             </div>
             <div className="section-intro">
               <p>
-                From digital product strategy to cloud modernization and managed reliability, our six specialized practices work as one cohesive delivery engine.
+                We unite senior architectural judgment, clean full-stack craftsmanship, and enterprise security discipline—helping leaders turn ambitious technology roadmaps into dependable production systems.
               </p>
               <Link className="arrow-link" href="/contact">
-                Request capability briefing <ArrowUpRight size={16} />
+                Schedule an executive briefing <ArrowUpRight size={16} />
               </Link>
             </div>
           </div>
 
-          <div className="service-grid">
-            {services.map(({ slug, number, category, icon: Icon, image, title, text, tags }) => (
-              <Link className="service-card" href={`/services/${slug}`} key={slug}>
-                <div className="service-visual">
-                  <Image src={image} alt="" width={640} height={300} />
-                  <div className="service-card-top">
-                    <span>
-                      {number} · {category}
-                    </span>
-                    <span className="service-icon-badge">
-                      <Icon size={17} strokeWidth={1.7} />
-                    </span>
-                  </div>
+          <div className="why-grid">
+            {executiveDifferentiators.map((item) => (
+              <article className="why-card" key={item.number}>
+                <div className="why-card-head">
+                  <span className="methodology-num">{item.number}</span>
+                  <span className="why-pill">{item.highlight}</span>
                 </div>
-                <div className="service-card-body">
-                  <h3>{title}</h3>
-                  <p>{text}</p>
-                  <div className="service-tags">
-                    {tags.map((tag) => (
-                      <span key={tag}>{tag}</span>
-                    ))}
-                  </div>
-                </div>
-                <span className="card-cta">
-                  Explore practice <ArrowUpRight size={16} />
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* INTERACTIVE INDUSTRIES SHOWCASE (TCS / INFOSYS / COGNIZANT PATTERN) */}
-      <IndustriesShowcase />
-
-      {/* ENTERPRISE METHODOLOGY BAND */}
-      <section className="stats-band" id="approach">
-        <div className="section-container">
-          <div className="approach-top">
-            <div>
-              <span className="eyebrow">
-                <span className="eyebrow-line" /> HOW WE DELIVER
-              </span>
-              <h2>
-                Built for clarity. <span className="serif-word">Engineered for impact.</span>
-              </h2>
-            </div>
-            <p className="approach-summary">
-              We combine senior architectural oversight with agile engineering execution—ensuring every engagement stays aligned to security, speed, and measurable business outcomes.
-            </p>
-          </div>
-
-          <div className="methodology-grid">
-            {methodologyPillars.map((pillar) => (
-              <article className="methodology-card" key={pillar.number}>
-                <span className="methodology-num">{pillar.number}</span>
-                <h3>{pillar.title}</h3>
-                <p>{pillar.description}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* SOLUTION ARCHITECTURES / WORK */}
-      <section className="section work-section" id="work">
-        <div className="section-container">
-          <div className="section-heading work-heading">
-            <div>
-              <div className="eyebrow">
-                <span className="eyebrow-line" /> SOLUTION BLUEPRINTS
-              </div>
-              <h2>
-                Architectures built for <span className="serif-word">real-world scale.</span>
-              </h2>
-            </div>
-            <div className="section-intro">
-              <p>
-                Illustrative reference architectures demonstrating how our teams structure high-trust, data-driven enterprise platforms.
-              </p>
-              <Link className="arrow-link" href="/contact">
-                Scope a custom architecture <ArrowUpRight size={16} />
-              </Link>
-            </div>
-          </div>
-
-          <div className="work-grid">
-            {solutionBlueprints.map((item) => (
-              <article className={`work-card ${item.accent}`} key={item.title}>
-                <div className="work-art">
-                  <div className="work-rings" />
-                  <div className="work-monogram">{item.monogram}</div>
-                  <span className="work-client">{item.sector.toUpperCase()}</span>
-                  <span className="work-art-mark" aria-hidden="true">
-                    <ArrowUpRight size={17} />
-                  </span>
-                </div>
-                <div className="work-details">
-                  <div className="work-type">{item.badge}</div>
-                  <h3>{item.title}</h3>
-                  <p>{item.summary}</p>
-                  <div className="work-arch-tags">
-                    {item.architecture.map((tech) => (
-                      <span key={tech}>{tech}</span>
-                    ))}
-                  </div>
-                  <div className="work-outcome">
-                    <CheckCircle2 size={15} />
-                    <span>{item.outcomeLabel}</span>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* INSIGHTS & AI SOLUTION GUIDE */}
-      <section className="ai-section" id="insights">
-        <div className="section-container">
-          <div className="section-heading">
-            <div>
-              <div className="eyebrow">
-                <span className="eyebrow-line" /> PERSPECTIVES &amp; THOUGHT LEADERSHIP
-              </div>
-              <h2>
-                Insights shaping <span className="serif-word">digital leadership.</span>
-              </h2>
-            </div>
-            <div className="section-intro">
-              <p>
-                Explore our executive viewpoints or query the Shreepad AI Solution Guide for tailored starting recommendations.
-              </p>
-            </div>
-          </div>
-
-          <div className="insights-grid">
-            {insights.map((article) => (
-              <article className="insight-card" key={article.id}>
-                <div className="insight-meta">
-                  <span>{article.tag}</span>
-                  <span>{article.readTime}</span>
-                </div>
-                <h3>{article.title}</h3>
-                <p>{article.excerpt}</p>
-                <ul className="insight-takeaways">
-                  {article.takeaways.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
-                </ul>
-                <button
-                  type="button"
-                  className="insight-action"
-                  onClick={() => openGuideWithPrompt(article.promptSuggestion)}
-                >
-                  Ask AI Guide about this <ArrowUpRight size={15} />
-                </button>
+                <h3>{item.title}</h3>
+                <p>{item.summary}</p>
               </article>
             ))}
           </div>
 
-          <div className="ai-banner">
-            <div className="ai-orbital" aria-hidden="true">
-              <div className="ai-ring" />
-              <div className="ai-ring ring-two" />
-              <div className="ai-core">
-                <Bot size={32} strokeWidth={1.4} />
-              </div>
-              <span className="ai-spark spark-one">
-                <Sparkles size={14} />
-              </span>
-              <span className="ai-spark spark-two">
-                <Asterisk size={15} />
-              </span>
-            </div>
-            <div className="ai-copy">
-              <div className="eyebrow">
-                <span className="eyebrow-line" /> INTERACTIVE DISCOVERY ASSISTANT
-              </div>
-              <h2>
-                Evaluating a new initiative? <span className="serif-word">Start right here.</span>
-              </h2>
-              <p>
-                Describe your goal—from cloud migration and AI automation to product engineering—and receive structured next steps from our interactive solution guide.
-              </p>
-              <div className="ai-banner-actions">
-                <button className="button button-lime" type="button" onClick={() => openGuideWithPrompt("")}>
-                  Launch AI Solution Guide <MessageCircle size={16} />
-                </button>
-                <span className="ai-note">
-                  <span className="caption-pulse" /> INSTANT ARCHITECTURE DIRECTION
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ABOUT SECTION */}
-      <section className="about-section" id="about">
-        <div className="section-container about-grid">
-          <div className="about-label">
-            <div className="eyebrow">
-              <span className="eyebrow-line" /> ABOUT SHREEPAD INFOTECH
-            </div>
-            <span className="about-index">LUCKNOW · INDIA · GLOBAL DELIVERY</span>
-          </div>
-
-          <div className="about-copy">
-            <h2>
-              Technology should empower ambition. <span className="serif-word">Never complicate it.</span>
-            </h2>
-            <p>
-              Shreepad Infotech is a technology consulting and engineering partner dedicated to helping businesses modernize with confidence. We unite strategic thinking, clean full-stack craftsmanship, and enterprise security discipline—staying accountable from discovery through long-term operations.
-            </p>
-            <div className="about-values">
-              <div>
-                <strong>Partner-First Accountability</strong>
-                <span>Direct access to senior engineers and solution architects.</span>
-              </div>
-              <div>
-                <strong>Pragmatic Innovation</strong>
-                <span>AI and cloud choices grounded in real operational ROI.</span>
-              </div>
-            </div>
-            <Link className="arrow-link" href="/contact">
-              Connect with our leadership team <ArrowRight size={15} />
-            </Link>
-          </div>
-
-          <div className="about-stamp" aria-hidden="true">
-            <Asterisk size={28} />
-            <span>
-              TRUST &amp;
-              <br />
-              CRAFT
-            </span>
-          </div>
-        </div>
-      </section>
-
-      {/* CAREERS SECTION */}
-      <section className="careers-section" id="careers">
-        <div className="section-container careers-inner">
-          <div className="careers-copy">
-            <span className="eyebrow">
-              <span className="eyebrow-line" /> CAREERS AT SHREEPAD INFOTECH
-            </span>
-            <h2>
-              Build meaningful systems alongside <span className="serif-word">curious minds.</span>
-            </h2>
-            <p>
-              We look for engineers, architects, designers, and problem-solvers who care deeply about code quality, user clarity, and client trust.
-            </p>
-            <div className="career-tracks">
-              {careerTracks.map((track) => (
-                <span key={track}>{track}</span>
+          <div className="commitment-strip">
+            <span className="commitment-label">OUR DELIVERY COMMITMENT</span>
+            <ul className="commitment-list">
+              {partnerCommitments.map((point) => (
+                <li key={point}>
+                  <CheckCircle2 size={15} />
+                  <span>{point}</span>
+                </li>
               ))}
-            </div>
-          </div>
-          <div className="careers-cta-wrap">
-            <button className="button button-career" type="button" onClick={() => setCareerModalOpen(true)}>
-              Submit your profile <ArrowUpRight size={16} />
-            </button>
-            <span className="careers-note">PDF, DOC, or DOCX resume · Direct review by our hiring team</span>
+            </ul>
           </div>
         </div>
       </section>
 
-      {/* CONTACT BAND */}
-      <section className="contact-section" id="contact">
+      {/* EXECUTIVE CTA BAND */}
+      <section className="contact-section">
         <div className="section-container contact-container">
           <div className="contact-kicker">
             <span className="caption-pulse" /> READY FOR WHAT’S NEXT
@@ -495,43 +253,14 @@ export default function Home() {
             Let’s build your <span className="serif-word">next advantage.</span>
           </h2>
           <p>
-            Share your challenge or roadmap goals. Our team will schedule a focused discovery conversation.
+            Share your business objectives or modernization timeline. Our senior architects will schedule a focused discovery conversation.
           </p>
           <div className="contact-cta-row">
             <Link className="button button-lime" href="/contact">
               Start a conversation <ArrowUpRight size={17} />
             </Link>
             <a className="button button-ghost" href={companyContact.whatsappHref} target="_blank" rel="noreferrer">
-              <MessageSquare size={16} /> WhatsApp us
-            </a>
-          </div>
-
-          <div className="contact-details">
-            <a className="contact-detail" href={companyContact.mapsHref} target="_blank" rel="noreferrer">
-              <MapPin size={18} />
-              <span>
-                <strong>Headquarters</strong>
-                <span>
-                  {companyContact.addressLine1},
-                  <br />
-                  {companyContact.addressLine2}
-                </span>
-              </span>
-              <ArrowUpRight className="contact-detail-arrow" size={14} />
-            </a>
-            <a className="contact-detail" href={companyContact.phoneHref}>
-              <Phone size={18} />
-              <span>
-                <strong>Telephone</strong>
-                <span>{companyContact.phoneDisplay}</span>
-              </span>
-            </a>
-            <a className="contact-detail" href={`mailto:${companyContact.email}`}>
-              <Mail size={18} />
-              <span>
-                <strong>Enterprise Inquiries</strong>
-                <span>{companyContact.email}</span>
-              </span>
+              <MessageSquare size={16} /> WhatsApp our advisory desk
             </a>
           </div>
         </div>
@@ -539,11 +268,9 @@ export default function Home() {
 
       <SiteFooter />
 
-      <AiGuideModal open={chatOpen} initialPrompt={chatPrompt} onClose={() => setChatOpen(false)} />
       <a className="floating-contact" href="/contact" aria-label="Contact Shreepad Infotech">
         <MessageCircle size={19} />
       </a>
-      <CareerApplicationModal open={careerModalOpen} onClose={closeCareerModal} />
     </main>
   );
 }

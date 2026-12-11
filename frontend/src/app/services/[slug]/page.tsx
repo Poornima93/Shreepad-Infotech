@@ -42,7 +42,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       <SiteHeader />
       <section className="service-detail-page">
         <div className="section-container">
-          <Link className="back-link" href="/#services">
+          <Link className="back-link" href="/services">
             <ArrowRight size={14} /> Back to all capabilities
           </Link>
 
@@ -119,7 +119,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <div className="related-services">
             <div className="related-header">
               <h3>Explore adjacent capabilities</h3>
-              <Link className="arrow-link" href="/#services">
+              <Link className="arrow-link" href="/services">
                 View all six practices <ArrowRight size={15} />
               </Link>
             </div>
