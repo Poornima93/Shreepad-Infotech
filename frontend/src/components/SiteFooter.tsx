@@ -3,6 +3,8 @@ import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, MessageSquare, Phone } from "lucide-react";
 import { companyContact } from "@/lib/enterprise";
 import { services } from "@/lib/services";
+import { policyLinks } from "@/lib/policies";
+import policyStyles from "./PolicyPage.module.css";
 
 export default function SiteFooter() {
   return (
@@ -84,6 +86,9 @@ export default function SiteFooter() {
           </div>
         </div>
 
+        <nav className={policyStyles.footerLinks} aria-label="Policies and frequently asked questions">
+          {policyLinks.map(({ slug, label }) => <Link key={slug} href={`/${slug}`}>{label}</Link>)}
+        </nav>
         <div className="footer-bottom">
           <span className="copyright">© 2026 SHREEPAD INFOTECH. ALL RIGHTS RESERVED.</span>
           <span className="footer-motto">STRATEGY · ENGINEERING · DIGITAL TRUST</span>
