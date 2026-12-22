@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Connected technology services</title><desc id="desc">A layered digital platform linking product engineering, data intelligence, secure cloud, and operations.</desc>
+  <defs>
+    <linearGradient id="bg" x1="68" y1="31" x2="646" y2="481" gradientUnits="userSpaceOnUse"><stop stop-color="#122849"/><stop offset="1" stop-color="#08111f"/></linearGradient>
+    <linearGradient id="core" x1="260" y1="125" x2="481" y2="374" gradientUnits="userSpaceOnUse"><stop stop-color="#183e58"/><stop offset="1" stop-color="#121c39"/></linearGradient>
+    <linearGradient id="mint" x1="189" y1="139" x2="536" y2="363" gradientUnits="userSpaceOnUse"><stop stop-color="#7af1d5"/><stop offset="1" stop-color="#6d91ff"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 251 -326 0 364 248)" gradientUnits="userSpaceOnUse"><stop stop-color="#55decf" stop-opacity=".19"/><stop offset="1" stop-color="#55decf" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" stroke="#b7d3ff" stroke-opacity=".08"/></pattern>
+    <filter id="shadow" x="154" y="99" width="418" height="341" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect x="18" y="18" width="684" height="464" rx="30" fill="url(#bg)"/><rect x="18" y="18" width="684" height="464" rx="30" fill="url(#grid)"/><rect x="18" y="18" width="684" height="464" rx="30" fill="url(#glow)"/>
+  <circle cx="360" cy="252" r="140" fill="#4ce2d0" fill-opacity=".18" filter="url(#shadow)"/>
+  <path d="m151 173 96-55m226 0 96 55M151 327l96 55m226 0 96-55" stroke="url(#mint)" stroke-opacity=".7" stroke-width="2" stroke-dasharray="5 8"/>
+  <rect x="232" y="111" width="256" height="276" rx="27" fill="url(#core)" stroke="#82f0dc" stroke-opacity=".55" stroke-width="1.5"/>
+  <rect x="253" y="132" width="214" height="62" rx="16" fill="#0c1728" stroke="#789bff" stroke-opacity=".45"/>
+  <circle cx="278" cy="163" r="11" fill="#6a98ff"/><path d="M273 163h10m-5-5v10" stroke="#edf5ff" stroke-width="1.8" stroke-linecap="round"/><path d="M300 155h99m-99 14h64" stroke="#d6e5ff" stroke-opacity=".75" stroke-width="5" stroke-linecap="round"/>
+  <rect x="253" y="211" width="99" height="78" rx="16" fill="#12263c" stroke="#5ce4d3" stroke-opacity=".65"/><path d="M274 245h19m-9.5-9.5v19" stroke="#78efdb" stroke-width="2" stroke-linecap="round"/><path d="M273 269h54" stroke="#91a9c8" stroke-width="4" stroke-linecap="round"/>
+  <rect x="368" y="211" width="99" height="78" rx="16" fill="#172643" stroke="#8a9bff" stroke-opacity=".65"/><circle cx="395" cy="242" r="11" stroke="#aab5ff" stroke-width="2"/><path d="m390 242 4 4 7-8M386 269h58" stroke="#b6c7e1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="253" y="306" width="214" height="59" rx="16" fill="#10283a" stroke="#58d8cb" stroke-opacity=".55"/><path d="M274 340h31l13-15 16 18 16-25 14 13h82" stroke="url(#mint)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="385" cy="318" r="3" fill="#7af1d5"/>
+  <g fill="#0e1c30" stroke="url(#mint)" stroke-width="1.5"><rect x="52" y="133" width="108" height="74" rx="18"/><rect x="560" y="133" width="108" height="74" rx="18"/><rect x="52" y="294" width="108" height="74" rx="18"/><rect x="560" y="294" width="108" height="74" rx="18"/></g>
+  <g stroke="#76ead8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M88 166h35m-35 10h24m-24 10h17M594 168l18-18 18 18m-18-18v40M84 333h42m-42-10h26m-26 20h32M592 331h38m-19-19v38m-12-28 12-10 12 10"/></g>
+  <g fill="#97acc8" opacity=".9"><circle cx="187" cy="87" r="3"/><circle cx="522" cy="85" r="4"/><circle cx="182" cy="420" r="4"/><circle cx="535" cy="414" r="3"/><circle cx="622" cy="249" r="3"/></g>
+</svg>

@@ -3,8 +3,6 @@ import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, MessageSquare, Phone } from "lucide-react";
 import { companyContact } from "@/lib/enterprise";
 import { services } from "@/lib/services";
-import { policyLinks } from "@/lib/policies";
-import policyStyles from "./PolicyPage.module.css";
 
 export default function SiteFooter() {
   return (
@@ -45,9 +43,9 @@ export default function SiteFooter() {
           <div className="footer-col">
             <h3>Company</h3>
             <ul>
-              <li><Link href="/services">All Services</Link></li>
               <li><Link href="/industries">Industries</Link></li>
-              <li><Link href="/solutions">Solutions &amp; Methodology</Link></li>
+              <li><Link href="/about">Delivery Methodology</Link></li>
+              <li><Link href="/solutions">Solution Architectures</Link></li>
               <li><Link href="/insights">Insights &amp; AI Guide</Link></li>
               <li><Link href="/about">About Shreepad</Link></li>
               <li><Link href="/careers">Careers</Link></li>
@@ -84,11 +82,19 @@ export default function SiteFooter() {
               </li>
             </ul>
           </div>
+
+          <div className="footer-col footer-policies">
+            <h3>Policies &amp; help</h3>
+            <ul>
+              <li><Link href="/policies/terms-and-conditions">Terms &amp; Conditions</Link></li>
+              <li><Link href="/policies/privacy-policy">Privacy Policy</Link></li>
+              <li><Link href="/policies/refund-policy">Refund Policy</Link></li>
+              <li><Link href="/policies/integrated-policy">Integrated Policy</Link></li>
+              <li><Link href="/policies/faqs">Frequently Asked Questions (FAQs)</Link></li>
+            </ul>
+          </div>
         </div>
 
-        <nav className={policyStyles.footerLinks} aria-label="Policies and frequently asked questions">
-          {policyLinks.map(({ slug, label }) => <Link key={slug} href={`/${slug}`}>{label}</Link>)}
-        </nav>
         <div className="footer-bottom">
           <span className="copyright">© 2026 SHREEPAD INFOTECH. ALL RIGHTS RESERVED.</span>
           <span className="footer-motto">STRATEGY · ENGINEERING · DIGITAL TRUST</span>
